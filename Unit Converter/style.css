@@ -1,0 +1,78 @@
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.user-field {
+    background-color: rgb(87, 39, 218);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0 25px 0;
+    color: white;
+}
+
+#value-input {
+    width: 120px;
+    height: 80px;
+    border: solid 1px white;
+    background-color:  white;
+    border-radius: 5px;
+    font-size: 50px;
+    color: rgb(87, 39, 218);
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 25px;
+    margin-top: 10px;
+}
+
+#value-input:focus {
+    outline: none;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    appearance: textfield;
+}
+
+#convert-btn {
+    width: 125px;
+    height: 35px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 8px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.unit-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(240, 240, 234);
+    padding-bottom: 40px;
+}
+
+.unit-item {
+    background-color: white;
+    width: 93%;
+    border-radius: 5px;
+    margin-top: 40px;
+    padding: 10px 0 10px 0;
+}
+
+h3 {
+    color: rgb(87, 39, 218);
+}
+
+p {
+    color: rgb(83, 83, 83);
+}
